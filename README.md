@@ -1,3 +1,4 @@
+# shopify Assignment
 # AI-Powered Shopify Analytics Application
 
 A comprehensive analytics application that connects to Shopify stores, processes natural language questions, generates ShopifyQL queries, and returns business-friendly insights.
@@ -441,14 +442,10 @@ Structured logging with correlation IDs for request tracing:
 4. Add tests
 5. Submit a pull request
 
-## License
-
-MIT License - see LICENSE file for details
 
 ## Support
 
 For issues and questions:
-- GitHub Issues: [repository-url]/issues
-- Documentation: [repository-url]/wiki
-- Email: support@example.com
-# shopifyAssign
+- GitHub Issues: [https://github.com/Meghanakommana]/issues
+- Email: meghanak957@gmail.com
+
