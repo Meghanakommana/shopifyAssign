@@ -1,0 +1,57 @@
+# Ruby version
+ruby File.read(".ruby-version").strip rescue RUBY_VERSION
+
+# Core Rails
+gem "rails", "~> 7.1.0"
+gem "rails-api", "~> 0.7.0"
+
+# Database
+gem "pg", "~> 1.1"
+gem "redis", "~> 4.0"
+
+# HTTP Client
+gem "faraday", "~> 2.7"
+gem "httparty", "~> 0.21.0"
+
+# JSON handling
+gem "oj", "~> 3.13"
+gem "jsonapi-serializer", "~> 0.10.0"
+
+# Authentication & Security
+gem "jwt", "~> 2.8"
+gem "bcrypt", "~> 3.1.7"
+gem "oauth2", "~> 2.0"
+
+# Shopify specific
+gem "shopify_api", "~> 11.0"
+
+# Environment & Configuration
+gem "dotenv-rails", "~> 2.7"
+gem "config", "~> 4.0"
+
+# Logging & Monitoring
+gem "lograge", "~> 0.11"
+gem " Skylight ", "~> 5.2" if ENV["SKYLIGHT_AUTH_TOKEN"]
+
+# Background Jobs (optional)
+gem "sidekiq", "~> 7.1"
+gem "sinatra", "~> 3.0" if defined?(Sidekiq)
+
+group :development, :test do
+  gem "rspec-rails", "~> 6.0"
+  gem "factory_bot_rails", "~> 6.2"
+  gem "faker", "~> 2.21"
+  gem "pry", "~> 0.13"
+  gem "pry-byebug", "~> 3.9"
+end
+
+group :test do
+  gem "shoulda-matchers", "~> 5.0"
+  gem "webmock", "~> 3.12"
+  gem "vcr", "~> 6.1"
+end
+
+group :production do
+  gem "puma", "~> 6.0"
+  gem "rack-timeout", "~> 0.6"
+end
